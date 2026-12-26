@@ -33,7 +33,7 @@
     {
       "id": "dragontea",
       "name": "DragonTea",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/DragonTea/static/icon.png",
@@ -103,7 +103,7 @@
     {
       "id": "kunmanga",
       "name": "KunManga",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/KunManga/static/icon.png",
@@ -129,7 +129,7 @@
     {
       "id": "mangakakalot",
       "name": "MangaKakalot",
-      "version": "1.0.0-alpha.11",
+      "version": "1.0.0-alpha.12",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaKakalot/static/icon.png",
@@ -142,7 +142,7 @@
     {
       "id": "toongod",
       "name": "ToonGod",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ToonGod/static/icon.png",
@@ -155,7 +155,7 @@
     {
       "id": "toonily",
       "name": "Toonily",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/Toonily/static/icon.png",
@@ -181,7 +181,7 @@
     {
       "id": "webtoonxyz",
       "name": "WebtoonXYZ",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/WebtoonXYZ/static/icon.png",
@@ -194,7 +194,7 @@
     {
       "id": "allporncomic",
       "name": "AllPornComic",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/AllPornComic/static/icon.png",
@@ -204,7 +204,7 @@
     {
       "id": "anilist",
       "name": "AniList",
-      "version": "1.0.0-alpha.19",
+      "version": "1.0.0-alpha.20",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/AniList/static/icon.png",
@@ -214,7 +214,7 @@
     {
       "id": "arthurscan",
       "name": "ArthurScan",
-      "version": "1.0.0-alpha.16",
+      "version": "1.0.0-alpha.17",
       "lang": "pt",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ArthurScan/static/icon.png",
@@ -224,7 +224,7 @@
     {
       "id": "coffeemanga",
       "name": "CoffeeManga",
-      "version": "1.0.0-alpha.16",
+      "version": "1.0.0-alpha.17",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/CoffeeManga/static/icon.png",
@@ -245,7 +245,7 @@
     {
       "id": "gourmetscans",
       "name": "GourmetScans",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/GourmetScans/static/icon.png",
@@ -265,7 +265,7 @@
     {
       "id": "hiperdex",
       "name": "HiperDex",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/HiperDex/static/icon.png",
@@ -275,7 +275,7 @@
     {
       "id": "lekmanga",
       "name": "LekManga",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "ar",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/LekManga/static/icon.png",
@@ -295,7 +295,7 @@
     {
       "id": "lhtranslation",
       "name": "LHTranslation",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/LHTranslation/static/icon.png",
@@ -305,7 +305,7 @@
     {
       "id": "lilymanga",
       "name": "LilyManga",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/LilyManga/static/icon.png",
@@ -325,7 +325,7 @@
     {
       "id": "madaradex",
       "name": "MadaraDex",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MadaraDex/static/icon.png",
@@ -335,7 +335,7 @@
     {
       "id": "manga3asq",
       "name": "Manga3asq",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "ar",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/Manga3asq/static/icon.png",
@@ -345,7 +345,7 @@
     {
       "id": "mangabat",
       "name": "MangaBat",
-      "version": "1.0.0-alpha.11",
+      "version": "1.0.0-alpha.12",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaBat/static/icon.png",
@@ -355,7 +355,7 @@
     {
       "id": "mangademon",
       "name": "MangaDemon",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaDemon/static/icon.png",
@@ -365,7 +365,7 @@
     {
       "id": "mangadistrict",
       "name": "MangaDistrict",
-      "version": "1.0.0-alpha.12",
+      "version": "1.0.0-alpha.13",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaDistrict/static/icon.png",
@@ -425,7 +425,7 @@
     {
       "id": "mangakoma",
       "name": "MangaKoma",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "lang": "ja",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaKoma/static/icon.png",
@@ -435,7 +435,7 @@
     {
       "id": "manganato",
       "name": "MangaNato",
-      "version": "1.0.0-alpha.11",
+      "version": "1.0.0-alpha.12",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaNato/static/icon.png",
@@ -445,7 +445,7 @@
     {
       "id": "manganelo",
       "name": "MangaNelo",
-      "version": "1.0.0-alpha.11",
+      "version": "1.0.0-alpha.12",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaNelo/static/icon.png",
@@ -455,7 +455,7 @@
     {
       "id": "mangaorigines",
       "name": "MangaOrigines",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "fr",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaOrigines/static/icon.png",
@@ -485,7 +485,7 @@
     {
       "id": "mangareadorg",
       "name": "MangaReadOrg",
-      "version": "1.0.0-alpha.17",
+      "version": "1.0.0-alpha.18",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaReadOrg/static/icon.png",
@@ -495,7 +495,7 @@
     {
       "id": "mangascantrad",
       "name": "MangaScantrad",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "fr",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaScantrad/static/icon.png",
@@ -515,7 +515,7 @@
     {
       "id": "mangaupdates",
       "name": "MangaUpdates",
-      "version": "1.0.0-alpha.9",
+      "version": "1.0.0-alpha.10",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaUpdates/static/icon.png",
@@ -525,7 +525,7 @@
     {
       "id": "mangaworld",
       "name": "MangaWorld",
-      "version": "1.0.0-alpha.5",
+      "version": "1.0.0-alpha.7",
       "lang": "it",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaWorld/static/icon.png",
@@ -535,7 +535,7 @@
     {
       "id": "mangaworldadult",
       "name": "MangaWorldAdult",
-      "version": "1.0.0-alpha.5",
+      "version": "1.0.0-alpha.7",
       "lang": "it",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaWorldAdult/static/icon.png",
@@ -545,7 +545,7 @@
     {
       "id": "mangazin",
       "name": "MangaZin",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaZin/static/icon.png",
@@ -555,7 +555,7 @@
     {
       "id": "manhuaplus",
       "name": "ManhuaPlus",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ManhuaPlus/static/icon.png",
@@ -565,7 +565,7 @@
     {
       "id": "manhuaus",
       "name": "Manhuaus",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/Manhuaus/static/icon.png",
@@ -575,7 +575,7 @@
     {
       "id": "manhwaclub",
       "name": "ManhwaClub",
-      "version": "1.0.0-alpha.3",
+      "version": "1.0.0-alpha.5",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ManhwaClub/static/icon.png",
@@ -585,7 +585,7 @@
     {
       "id": "manhwaraw",
       "name": "ManhwaRaw",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "ko",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ManhwaRaw/static/icon.png",
@@ -595,7 +595,7 @@
     {
       "id": "manhwatop",
       "name": "ManhwaTop",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/ManhwaTop/static/icon.png",
@@ -625,7 +625,7 @@
     {
       "id": "punkrecords",
       "name": "PunkRecords",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "lang": "fr",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/PunkRecords/static/icon.png",
@@ -655,7 +655,7 @@
     {
       "id": "raw1001",
       "name": "Raw1001",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "lang": "ja",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/Raw1001/static/icon.png",
@@ -685,7 +685,7 @@
     {
       "id": "samuraiscan",
       "name": "SamuraiScan",
-      "version": "1.0.0-alpha.14",
+      "version": "1.0.0-alpha.15",
       "lang": "es",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/SamuraiScan/static/icon.png",
@@ -695,7 +695,7 @@
     {
       "id": "setsuscans",
       "name": "SetsuScans",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/SetsuScans/static/icon.png",
@@ -725,7 +725,7 @@
     {
       "id": "utoon",
       "name": "UToon",
-      "version": "1.0.0-alpha.15",
+      "version": "1.0.0-alpha.16",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/UToon/static/icon.png",
@@ -735,7 +735,7 @@
     {
       "id": "yaoiscan",
       "name": "YaoiScan",
-      "version": "1.0.0-alpha.12",
+      "version": "1.0.0-alpha.13",
       "lang": "en",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/YaoiScan/static/icon.png",
