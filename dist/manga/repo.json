@@ -453,16 +453,6 @@
       "description": "Extension that pulls content from nelomanga.net."
     },
     {
-      "id": "mangaorigines",
-      "name": "MangaOrigines",
-      "version": "1.0.0-alpha.15",
-      "lang": "fr",
-      "nsfw": true,
-      "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaOrigines/static/icon.png",
-      "entry": "mangaorigines.plugin.js",
-      "description": "Extension that pulls content from mangas-origines.fr."
-    },
-    {
       "id": "mangapill",
       "name": "Mangapill",
       "version": "1.0.0-alpha.12",
@@ -495,12 +485,12 @@
     {
       "id": "mangascantrad",
       "name": "MangaScantrad",
-      "version": "1.0.0-alpha.16",
+      "version": "1.0.0-alpha.17",
       "lang": "fr",
       "nsfw": true,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaScantrad/static/icon.png",
       "entry": "mangascantrad.plugin.js",
-      "description": "Extension that pulls content from manga-scantrad.io."
+      "description": "Extension that pulls content from manga-scantrad.com."
     },
     {
       "id": "mangataro",
@@ -541,16 +531,6 @@
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaWorldAdult/static/icon.png",
       "entry": "mangaworldadult.plugin.js",
       "description": "Extension that pulls content from www.mangaworldadult.net."
-    },
-    {
-      "id": "mangazin",
-      "name": "MangaZin",
-      "version": "1.0.0-alpha.15",
-      "lang": "en",
-      "nsfw": true,
-      "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/MangaZin/static/icon.png",
-      "entry": "mangazin.plugin.js",
-      "description": "Extension that pulls content from mangazin.org."
     },
     {
       "id": "manhuaplus",
@@ -681,16 +661,6 @@
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/RoyalRoad/static/icon.png",
       "entry": "royalroad.plugin.js",
       "description": "Extension that pulls web novels from royalroad.com and renders their chapters as readable pages."
-    },
-    {
-      "id": "samuraiscan",
-      "name": "SamuraiScan",
-      "version": "1.0.0-alpha.15",
-      "lang": "es",
-      "nsfw": true,
-      "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/SamuraiScan/static/icon.png",
-      "entry": "samuraiscan.plugin.js",
-      "description": "Extension that pulls content from samurai.j5z.xyz."
     },
     {
       "id": "setsuscans",
