@@ -89,7 +89,7 @@
     {
       "id": "weebcentral",
       "name": "WeebCentral",
-      "version": "1.0.0-alpha.25",
+      "version": "1.0.0-alpha.26",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/WeebCentral/static/icon.png",
@@ -97,19 +97,6 @@
       "description": "[Verified | Popular] Extension that pulls content from weebcentral.com.",
       "badges": [
         "Verified",
-        "Popular"
-      ]
-    },
-    {
-      "id": "kunmanga",
-      "name": "KunManga",
-      "version": "1.0.0-alpha.15",
-      "lang": "en",
-      "nsfw": false,
-      "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/KunManga/static/icon.png",
-      "entry": "kunmanga.plugin.js",
-      "description": "[Popular] Extension that pulls content from kunmanga.co.uk.",
-      "badges": [
         "Popular"
       ]
     },
