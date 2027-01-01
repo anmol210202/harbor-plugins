@@ -209,6 +209,16 @@
       "description": "Extension that pulls content from arthurscan.xyz."
     },
     {
+      "id": "batcave",
+      "name": "BatCave",
+      "version": "1.0.1",
+      "lang": "en",
+      "nsfw": false,
+      "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/BatCave/static/icon.png",
+      "entry": "batcave.plugin.js",
+      "description": "Extension that pulls content from batcave.biz."
+    },
+    {
       "id": "coffeemanga",
       "name": "CoffeeManga",
       "version": "1.0.0-alpha.17",
@@ -302,7 +312,7 @@
     {
       "id": "lnori",
       "name": "LNori",
-      "version": "1.0.0-alpha.3",
+      "version": "1.0.0-alpha.4",
       "lang": "en",
       "nsfw": false,
       "icon": "https://raw.githubusercontent.com/inkdex/extensions/master/0.9/stable/LNori/static/icon.png",

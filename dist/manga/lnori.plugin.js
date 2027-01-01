@@ -1,5 +1,5 @@
 // Auto-generated Harbor Manga Source Plugin from Paperback 0.9
-// Source: LNori (v1.0.0-alpha.3)
+// Source: LNori (v1.0.0-alpha.4)
 // Upstream: inkdex/extensions (0.9/stable)
 
 (() => {
